@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+ <rect width="800" height="1000" fill="#e9edf2"/>
+ <circle cx="400" cy="345" r="145" fill="#c6ced8"/>
+ <path d="M170 920c20-215 110-330 230-330s210 115 230 330" fill="#c6ced8"/>
+ <text x="400" y="970" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" fill="#657080">PROFILE PHOTO</text>
+</svg>
